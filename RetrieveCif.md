@@ -10,7 +10,7 @@ docker run -it --rm \
   area51/nrod-cif \
   cifretrieve \
   -d /archives \
-  -d /archives/pending
+  -o /archives/pending
 ```
 
 here:
@@ -22,3 +22,5 @@ Be aware this will grow daily so archive them or just keep the last few weeks wo
 * -o defines where a file is written containing the suggested CIF files to import
 
 Running this will generate a file called pending which you can pass to [[cifimport|ImportCif]]
+
+See [[cifimport]] for the available options to this command
