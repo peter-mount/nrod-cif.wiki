@@ -1,5 +1,5 @@
 # Retrieving CIF files
-Retrieving the CIF files including any daily updates is performed by the cifretrieve utility
+Retrieving the CIF files including any daily updates is performed by the [[cifretrieve]] utility
 
 ```shell
 docker run -it --rm \
